@@ -1,0 +1,46 @@
+{
+  "seeds": [
+    1234,
+    1235,
+    1236,
+    1237,
+    1238,
+    1239,
+    1240,
+    1241,
+    1242,
+    1243
+  ],
+  "iterations": 300000,
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "eps": 1e-08,
+  "weight_decay": 0.0,
+  "gradient_clipping": false,
+  "lr_step": 5000,
+  "lr_gamma": 0.9,
+  "initialization": "xavier_normal_gain1_bias_uniform_fanin",
+  "activation": "tanh",
+  "dtype": "float32",
+  "tf32": false,
+  "graph_eager_updates": 3,
+  "eval_every": 5000,
+  "checkpoint_every": 25000,
+  "progress_every": 1000,
+  "sampling_trace_every": 1000,
+  "initialization_weights": {
+    "distribution": "xavier_normal",
+    "gain": 1.0,
+    "mean": 0.0,
+    "variance": "2/(fan_in+fan_out)"
+  },
+  "initialization_bias": {
+    "distribution": "uniform",
+    "lower": "-1/sqrt(fan_in)",
+    "upper": "+1/sqrt(fan_in)"
+  }
+}
